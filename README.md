@@ -62,3 +62,4 @@ Write the function descriptions for your plugins as carefully as you write the p
 Semantic Kernel is an open source project maintained by Microsoft. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Microsoft.
 
 <!-- m:d78c8331b0 -->
+
